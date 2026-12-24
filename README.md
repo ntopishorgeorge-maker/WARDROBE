@@ -19,7 +19,7 @@ The app's code is public. Your clothes and photos are not uploaded; they stay on
 In your old app: Insights > Export. In the installed app: More > Import, and pick that file.
 
 ## Updating later
-Upload the new files and raise the version number in sw.js (it is now `wardrobe-v2`). Close and reopen the app twice.
+Upload the new files and raise the version number in sw.js (it is now `wardrobe-v3`). Close and reopen the app twice.
 
 ## Keep your data safe
 Export a backup regularly. Clearing Chrome's site data can erase your wardrobe.
